@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>John Doe | Front-End Developer Portfolio</title>
+
+<meta name="description"
+      content="Portfolio of John Doe, Front-End Developer specializing in accessible, responsive and high-performance websites.">
+
+<meta name="keywords"
+      content="Front-End Developer, Portfolio, Accessibility, HTML5, CSS3, JavaScript, SEO">
+
+<meta name="author" content="John Doe">
+
+<meta property="og:title" content="John Doe Portfolio">
+<meta property="og:description"
+      content="Accessible and modern web development portfolio.">
+<meta property="og:type" content="website">
+
+<link rel="canonical" href="https://example.com">
+
+<style>
+/* ===== RESET ===== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: #ffffff;
+}
+
+/* ===== ACCESSIBILITY ===== */
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+}
+
+.skip-link:focus {
+    left: 20px;
+    top: 20px;
+    background: #000;
+    color: #fff;
+    padding: 10px;
+    z-index: 9999;
+}
+
+:focus {
+    outline: 3px solid #005fcc;
+    outline-offset: 2px;
+}
+
+/* ===== LAYOUT ===== */
+
+.container {
+    width: min(1100px, 90%);
+    margin: auto;
+}
+
+header {
+    background: #1f2937;
+    color: white;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+section {
+    padding: 4rem 0;
+}
+
+.hero {
+    text-align: center;
+    background: #f3f4f6;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.button {
+    display: inline-block;
+    background: #005fcc;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+}
+
+.button:hover,
+.button:focus {
+    background: #0044aa;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+article {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+form {
+    max-width: 700px;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button {
+    margin-top: 1rem;
+    background: #005fcc;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover,
+button:focus {
+    background: #0044aa;
+}
+
+footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Skip Navigation -->
+<a href="#main-content" class="skip-link">
+    Skip to Main Content
+</a>
+
+<!-- HEADER -->
+<header role="banner">
+    <div class="container">
+
+        <h1>John Doe</h1>
+
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<!-- MAIN -->
+<main id="main-content">
+
+    <!-- HERO -->
+    <section
+        id="home"
+        class="hero"
+        aria-labelledby="hero-title">
+
+        <div class="container">
+
+            <h2 id="hero-title">
+                Front-End Developer
+            </h2>
+
+            <p>
+                Building accessible, responsive and user-friendly web experiences.
+            </p>
+
+            <a href="#projects" class="button">
+                View My Projects
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section
+        id="about"
+        aria-labelledby="about-heading">
+
+        <div class="container">
+
+            <h2 id="about-heading">
+                About Me
+            </h2>
+
+            <p>
+                I specialize in creating inclusive digital experiences using
+                semantic HTML5, modern CSS, JavaScript and accessibility-first
+                design principles.
+            </p>
+
+            <h3>Skills</h3>
+
+            <ul>
+                <li>HTML5 & Semantic Markup</li>
+                <li>CSS3 & Responsive Design</li>
+                <li>JavaScript</li>
+                <li>Web Accessibility (WCAG)</li>
+                <li>SEO Optimization</li>
+            </ul>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section
+        id="projects"
+        aria-labelledby="projects-heading">
+
+        <div class="container">
+
+            <h2 id="projects-heading">
+                Featured Projects
+            </h2>
+
+            <div class="projects-grid">
+
+                <article aria-labelledby="project1">
+                    <h3 id="project1">
+                        E-Commerce Platform
+                    </h3>
+                    <p>
+                        Accessible online shopping experience with responsive UI.
+                    </p>
+                </article>
+
+                <article aria-labelledby="project2">
+                    <h3 id="project2">
+                        Task Management App
+                    </h3>
+                    <p>
+                        Productivity application designed using accessibility best practices.
+                    </p>
+                </article>
+
+                <article aria-labelledby="project3">
+                    <h3 id="project3">
+                        Business Landing Page
+                    </h3>
+                    <p>
+                        SEO-optimized landing page achieving excellent Lighthouse scores.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section
+        id="contact"
+        aria-labelledby="contact-heading">
+
+        <div class="container">
+
+            <h2 id="contact-heading">
+                Contact Me
+            </h2>
+
+            <form
+                action="#"
+                method="post"
+                aria-label="Contact Form">
+
+                <fieldset>
+
+                    <legend>
+                        Contact Information
+                    </legend>
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        autocomplete="name"
+                        required>
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required>
+
+                    <label for="subject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        required>
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        required></textarea>
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        &copy; 2026 John Doe. All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+</html>
